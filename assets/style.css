@@ -250,12 +250,12 @@ body.home .perks { margin: 0; }
 
 /* ===== turnkey header: her layout (links left, big centered logo, one CTA right),
    sticky, shrinks smoothly on scroll ===== */
-.headwrap, body.home .home-head { position: sticky; top: 0; z-index: 70; background: var(--paper); }
+.headwrap, body.home .band:has(> .home-head) { position: sticky; top: 0; z-index: 70; background: var(--paper); }
 .headwrap { max-width: none;
   margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
 .headwrap .home-head { max-width: 1020px; margin-inline: auto; padding-inline: 16px; }
 body.home .home-head { padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
-body.shrunk .headwrap, body.home.shrunk .home-head { box-shadow: 0 1px 0 var(--rule); }
+body.shrunk .headwrap, body.home.shrunk .band:has(> .home-head) { box-shadow: 0 1px 0 var(--rule); }
 .home-head .explore { display: none; }   /* one CTA: Book online */
 @media (min-width: 921px) {
   .home-head { min-height: 150px; transition: min-height .35s ease; }
