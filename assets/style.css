@@ -39,9 +39,11 @@ a { color: var(--ink); text-decoration-color: var(--bloom); text-underline-offse
 a:focus-visible, button:focus-visible { outline: 2px solid var(--bloom); outline-offset: 2px; }
 strong { font-weight: 600; }
 
-/* demo ribbon — styled like her tan announcement bar, sticky for liability's sake */
+/* demo ribbon — styled like her tan announcement bar, sticky for liability's sake; full-bleed on every page */
+html, body { overflow-x: clip; }
 .demo-ribbon { position: sticky; top: 0; z-index: 60; background: var(--tan); color: #070707;
-  font: 500 12.5px/1.5 var(--body); text-align: center; padding: 8px 12px; margin: 0; }
+  font: 500 12.5px/1.5 var(--body); text-align: center; padding: 8px 12px; margin: 0;
+  width: 100vw; margin-left: calc(50% - 50vw); }
 .demo-ribbon a { color: inherit; text-decoration-color: currentColor; }
 
 /* nav */
@@ -115,6 +117,17 @@ footer .cols { display: flex; gap: 24px; flex-wrap: wrap; }
   background: transparent; border: 1px solid var(--ring); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
+/* review proof — real reviews from her public profiles */
+.rev { display: grid; gap: 8px; align-content: start; }
+.rev blockquote { margin: 0; font-size: 1rem; line-height: 1.55; }
+.stars { color: #DB9E00; letter-spacing: 3px; font-size: .92rem; }
+.rev .who-line { font-size: .88rem; color: var(--soft); }
+.badges { display: flex; gap: 10px; flex-wrap: wrap; }
+.badge { display: inline-flex; align-items: center; gap: 7px; font: 600 11px/1 var(--body); letter-spacing: .06em;
+  text-transform: uppercase; background: var(--chip); border: 1px solid var(--ring); border-radius: 999px;
+  padding: 8px 14px; color: var(--soft); text-decoration: none; }
+.badge strong { color: var(--ink); }
+
 /* note-for-Maddy callout: light but prominent */
 .m-note { border-left: 3px solid var(--bloom); background: var(--card); border: 1px solid var(--ring);
   border-left-width: 3px; border-left-color: var(--bloom); border-radius: 0 var(--radius) var(--radius) 0;
@@ -145,8 +158,12 @@ body.home { padding-left: 0; padding-right: 0; }
 .band-spring :is(h1,h2,p), .band-tan :is(h1,h2,p), .band-forest :is(h2,h3,p) { color: inherit; }
 .btn.outline { background: transparent; color: inherit; border: 1.5px solid currentColor; }
 .btn.caps { font: 600 11.5px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; padding: 14px 22px; }
-.home-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding-block: 18px 14px; }
+.home-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding-block: 18px 14px; position: relative; }
 .home-head .logo img { width: min(190px, 42vw); display: block; }
+@media (min-width: 921px) { /* her layout: logo dead-center in the header */
+  .home-head { min-height: 86px; }
+  .home-head .logo { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+}
 .home-head .links { display: flex; gap: 16px; flex-wrap: wrap; margin-left: auto; font-size: .95rem; align-items: center; }
 .home-head .links a { text-decoration: none; color: var(--soft); }
 .hero-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px; align-items: center; }
