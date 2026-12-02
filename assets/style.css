@@ -42,8 +42,10 @@ strong { font-weight: 600; }
 /* demo ribbon — styled like her tan announcement bar, sticky for liability's sake; full-bleed on every page */
 html, body { overflow-x: clip; }
 .demo-ribbon { position: sticky; top: 0; z-index: 60; background: var(--tan); color: #070707;
-  font: 500 12.5px/1.5 var(--body); text-align: center; padding: 8px 12px; margin: 0;
-  width: 100vw; margin-left: calc(50% - 50vw); }
+  font: 500 12.5px/1.5 var(--body); text-align: center; padding: 8px 12px;
+  margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
+body.home .demo-ribbon { margin: 0; }
+.headwrap { max-width: 1020px; margin-inline: auto; }
 .demo-ribbon a { color: inherit; text-decoration-color: currentColor; }
 
 /* nav */
