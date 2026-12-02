@@ -183,6 +183,9 @@ nav { position: relative; }
   nav .links, .home-head .links { display: none; }
   nav > .btn { margin-left: auto; }
   .home-head > .btn.caps.explore { display: none; }
+  .home-head { gap: 10px; }
+  .home-head .logo { margin-right: auto; }
+  .home-head .logo img { width: min(118px, 30vw); }
   .burger { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; cursor: pointer;
     width: 42px; height: 42px; padding: 10px; border: 1px solid var(--rule); border-radius: 10px; color: inherit; }
   .burger span { display: block; height: 2px; width: 100%; background: currentColor; border-radius: 2px; }
