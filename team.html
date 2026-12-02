@@ -135,6 +135,6 @@
   <span>© 2026 Toots and Roots Gardening Services · Demo rebuild — not the live site</span>
 </footer>
 </div>
-<script>addEventListener("scroll",()=>document.body.classList.toggle("shrunk",scrollY>24),{passive:true});</script>
+<script>addEventListener("scroll",()=>{const y=scrollY,c=document.body.classList;if(y>110&&!c.contains("shrunk"))c.add("shrunk");else if(y<18&&c.contains("shrunk"))c.remove("shrunk")},{passive:true});</script>
 </body>
 </html>
