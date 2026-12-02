@@ -235,3 +235,13 @@ nav { position: relative; }
 .baslide .over { clip-path: inset(0 calc(100% - var(--pos, 50%)) 0 0); }
 .baslide::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; background: #FDFEF2; opacity: .9; pointer-events: none; }
 .baslide input[type="range"] { position: absolute; left: 4%; right: 4%; bottom: 10px; width: 92%; margin: 0; accent-color: var(--leaf); z-index: 2; cursor: ew-resize; }
+
+/* perks strip — one-line icon bar under the header, like Jon's tag strip */
+.perks { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 26px;
+  padding: 11px 16px; border-bottom: 1px solid var(--rule);
+  margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
+body.home .perks { margin: 0; }
+.perks span { display: inline-flex; align-items: center; gap: 8px; font: 600 11.5px/1 var(--body);
+  letter-spacing: .14em; text-transform: uppercase; color: var(--moss); white-space: nowrap; }
+.perks svg { width: 15px; height: 15px; flex: none; color: var(--leaf); }
+@media (max-width: 560px) { .perks { gap: 6px 14px; } .perks span { font-size: 10px; letter-spacing: .09em; gap: 6px; } }
