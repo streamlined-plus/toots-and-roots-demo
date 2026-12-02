@@ -244,4 +244,6 @@ body.home .perks { margin: 0; }
 .perks span { display: inline-flex; align-items: center; gap: 8px; font: 600 11.5px/1 var(--body);
   letter-spacing: .14em; text-transform: uppercase; color: var(--moss); white-space: nowrap; }
 .perks svg { width: 15px; height: 15px; flex: none; color: var(--leaf); }
-@media (max-width: 560px) { .perks { gap: 6px 14px; } .perks span { font-size: 10px; letter-spacing: .09em; gap: 6px; } }
+.perks { flex-wrap: nowrap; }
+@media (max-width: 880px) { .perks { gap: 16px; } .perks span { font-size: 10px; letter-spacing: .1em; gap: 6px; } .perks svg { width: 13px; height: 13px; } }
+@media (max-width: 600px) { .perks { gap: 10px; padding: 9px 10px; } .perks span { font-size: 8.5px; letter-spacing: .05em; gap: 5px; } .perks svg { width: 11px; height: 11px; } }
