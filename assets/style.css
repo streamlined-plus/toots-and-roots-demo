@@ -295,3 +295,21 @@ body.home .demo-note { margin: 0; }
 .demo-note button { position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
   background: none; border: 0; cursor: pointer; color: #070707;
   font: 600 16px/1 var(--body); padding: 6px 12px; }
+
+/* big global footer */
+.bigfoot { background: #184C2E; color: #FDFEF2;
+  margin: 34px calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  padding: 46px 24px 26px; }
+body.home .bigfoot { margin-inline: 0; }
+.bigfoot .cols4 { max-width: 1020px; margin: 0 auto; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 28px 24px; }
+.bigfoot h4 { font: 400 1.02rem/1.3 var(--display); color: #CCEFAC; margin: 0 0 10px; }
+.bigfoot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.bigfoot li { max-width: none; }
+.bigfoot a { color: #FDFEF2; text-decoration: none; opacity: .92; font-size: .9rem; }
+.bigfoot a:hover { text-decoration: underline; color: #CCEFAC; opacity: 1; }
+.bigfoot .brandcol p { color: #FDFEF2; opacity: .85; font-size: .9rem; max-width: 30ch; }
+.bigfoot .basebar { max-width: 1020px; margin: 32px auto 0; padding-top: 16px;
+  border-top: 1px solid rgba(253, 254, 242, .22); display: flex; flex-wrap: wrap;
+  gap: 8px 20px; justify-content: space-between; font-size: .78rem; opacity: .85; }
+.bigfoot .basebar a { font-size: inherit; }
