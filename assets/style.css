@@ -247,3 +247,37 @@ body.home .perks { margin: 0; }
 .perks { flex-wrap: nowrap; }
 @media (max-width: 880px) { .perks { gap: 16px; } .perks span { font-size: 10px; letter-spacing: .1em; gap: 6px; } .perks svg { width: 13px; height: 13px; } }
 @media (max-width: 600px) { .perks { gap: 10px; padding: 9px 10px; } .perks span { font-size: 8.5px; letter-spacing: .05em; gap: 5px; } .perks svg { width: 11px; height: 11px; } }
+
+/* ===== turnkey header: her layout (links left, big centered logo, one CTA right),
+   sticky, shrinks smoothly on scroll ===== */
+.headwrap, body.home .home-head { position: sticky; top: 0; z-index: 70; background: var(--paper); }
+.headwrap { max-width: none;
+  margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
+.headwrap .home-head { max-width: 1020px; margin-inline: auto; padding-inline: 16px; }
+body.home .home-head { padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+body.shrunk .headwrap, body.home.shrunk .home-head { box-shadow: 0 1px 0 var(--rule); }
+.home-head .explore { display: none; }   /* one CTA: Book online */
+@media (min-width: 921px) {
+  .home-head { min-height: 150px; transition: min-height .35s ease; }
+  .home-head .logo { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+  .home-head .logo img { width: 230px; transition: width .35s ease; }
+  .home-head .links { margin-left: 0; margin-right: auto; }
+  body.shrunk .home-head { min-height: 84px; }
+  body.shrunk .home-head .logo img { width: 150px; }
+}
+@media (min-width: 1100px) {
+  .home-head { min-height: 178px; }
+  .home-head .logo img { width: 300px; }
+}
+
+/* perks strip takes the tan announcement-bar slot */
+.perks { background: var(--tan); border-bottom: 0; }
+.perks span { color: #070707; }
+.perks svg { color: #184C2E; }
+
+/* demo note becomes a small corner chip — always present, never competing */
+.demo-ribbon { position: fixed; top: auto; bottom: 14px; left: 14px; z-index: 90;
+  width: max-content; max-width: 330px; margin: 0; border-radius: 999px;
+  padding: 8px 14px; font-size: 11px; line-height: 1.45; text-align: left;
+  box-shadow: 0 4px 16px rgba(7, 7, 7, .2); }
+body.home .demo-ribbon { margin: 0; }
