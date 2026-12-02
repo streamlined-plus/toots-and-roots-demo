@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>What This Rebuild Changes | Toots and Roots demo</title>
+<meta name="description" content="Every fix from the September and December audits, applied in this rebuild — with what stays in Wix and how the demo is kept out of Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
+<nav>
+  <a class="brand" href="index.html">Toots and Roots<small>Gardening Services · Chicago</small></a>
+  <div class="links">
+    <a href="portfolio.html">Portfolio</a><a href="faq.html">FAQ &amp; Prices</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+  <a class="btn" href="book-online.html">Book online</a>
+</nav>
+
+<header class="hero">
+  <span class="eyebrow">For Madeline — the receipt</span>
+  <h1>What this rebuild changes</h1>
+  <p class="lede">Every fix below comes from the September assessment or the December field notes. Nothing here touched the live site; each item can be carried into Wix one by one, or this front-end can live beside Wix (which keeps bookings and payments either way).</p>
+</header>
+
+<section>
+  <div class="tablewrap card" style="padding:8px 14px">
+    <table style="min-width:640px">
+      <thead><tr><th>#</th><th>Fix</th><th>On the live site today</th><th>In this rebuild</th></tr></thead>
+      <tbody>
+        <tr><td class="n">1</td><td><strong>One price per service</strong></td><td>Garden Updates "$900" vs "$325"; Design "$2,500" vs "$1,200"</td><td>One rate table on the FAQ; every page quotes it. You pick the real figures once.</td></tr>
+        <tr><td class="n">2</td><td><strong>Seasonal containers page</strong></td><td>Button → contact page; three likely URLs 404</td><td>A real, bookable page with the FAQ's $150–$650 range — live for the December window.</td></tr>
+        <tr><td class="n">3</td><td><strong>One business name</strong></td><td>Four spellings across schema, titles, footer, llms.txt</td><td>"Toots and Roots Gardening Services" everywhere, schema included.</td></tr>
+        <tr><td class="n">4</td><td><strong>Headings that answer searches</strong></td><td>About has no H1; Portfolio's H1 sits below the fold; "Gardens for everyone" is the homepage H1</td><td>Every page opens with a query-shaped H1; "Gardens for everyone" stays as the display line above it.</td></tr>
+        <tr><td class="n">5</td><td><strong>Alt text on every image</strong></td><td>12 of 15 portfolio images unlabeled; file-name alts on home</td><td>Every image slot carries a descriptive label ("Dry-shade front yard, Northwest Side").</td></tr>
+        <tr><td class="n">6</td><td><strong>Full business schema</strong></td><td>Name, phone, ZIP only</td><td>areaServed, email, founder, sameAs, priceRange — plus FAQPage markup on the FAQ.</td></tr>
+        <tr><td class="n">7</td><td><strong>Neighborhoods named</strong></td><td>Suburbs only; zero Chicago neighborhoods anywhere</td><td>West Town, Ukrainian Village, Wicker Park, Bucktown, Logan Square named on home and contact.</td></tr>
+        <tr><td class="n">8</td><td><strong>Booking confidence</strong></td><td>No rain/reschedule/refund policy near the Book button; no reviews on booking pages</td><td>Policy and a review sit beside the buttons. (Policy wording is a draft for your approval.)</td></tr>
+        <tr><td class="n">9</td><td><strong>Homepage title length</strong></td><td>74 characters, truncates in results</td><td>"Chicago Garden Design &amp; Landscaping | Toots and Roots" (~54).</td></tr>
+        <tr><td class="n">10</td><td><strong>Clean URLs &amp; footer</strong></td><td>Slugs end "-1"/"-2"; accessibility lives at /copy-of-terms-of-service; "© 2025"</td><td>Clean slugs; current year; accessibility link labeled correctly.</td></tr>
+        <tr><td class="n">11</td><td><strong>Blog calendar</strong></td><td>Two great posts, nothing since February</td><td>Five-post winter calendar, each post pointing to its matching service.</td></tr>
+        <tr><td class="n">12</td><td><strong>Service pages that sell</strong></td><td>Meta descriptions are pasted body text; generic "Service Description" headings</td><td>Written 150-character descriptions; headings that answer the page's question.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid">
+    <div class="card stack">
+      <h3>What deliberately stays in Wix</h3>
+      <p>Bookings, payments, client records and reminders. The scheduler is the part that already works exceptionally well with low admin — both audits say keep it. This front-end can simply point its buttons at it.</p>
+    </div>
+    <div class="card stack">
+      <h3>How this demo stays invisible</h3>
+      <ul class="plain">
+        <li><code class="mono">noindex, nofollow</code> on every page</li>
+        <li><code class="mono">robots.txt</code> blocking all crawlers</li>
+        <li><code class="mono">rel=canonical</code> pointing each page at its live tootsandroots.com equivalent</li>
+        <li>An automated check runs on every change and fails the build if any page ever loses these tags</li>
+      </ul>
+      <p class="note">Your live site's Google standing cannot be affected by this demo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cols">
+    <span>Demo rebuild prepared by J.E. Lambert · Streamlined Content</span>
+    <span>Built and maintained with Claude — commit history tells the story</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
