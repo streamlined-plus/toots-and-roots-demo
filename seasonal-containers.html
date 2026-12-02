@@ -12,14 +12,24 @@
 </head>
 <body>
 <div class="wrap">
-<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
 <nav>
   <a class="brand" href="index.html">Toots and Roots<small>Gardening Services · Chicago</small></a>
+  <input type="checkbox" id="nav-open" class="nav-open" aria-label="Open menu">
   <div class="links">
-    <a href="portfolio.html">Portfolio</a><a href="faq.html">FAQ &amp; Prices</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    <div class="navgroup">
+      <a href="portfolio.html">Our Work <span class="car">▼</span></a>
+      <div class="drop"><a href="portfolio.html">Portfolio</a><a href="index.html#services">Services</a><a href="contact.html#areas">Areas</a></div>
+    </div>
+    <div class="navgroup">
+      <a href="about.html">About <span class="car">▼</span></a>
+      <div class="drop"><a href="contact.html">Contact</a><a href="blog.html">Blog</a><a href="faq.html">FAQ</a></div>
+    </div>
+    <a href="faq.html">Prices</a>
   </div>
   <a class="btn" href="book-online.html">Book online</a>
+  <label for="nav-open" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
 </nav>
+<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
 
 <header class="hero">
   <span class="eyebrow">New page · the one that didn't exist</span>

@@ -13,20 +13,67 @@
 </head>
 <body>
 <div class="wrap">
-<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
 <nav>
   <a class="brand" href="index.html">Toots and Roots<small>Gardening Services · Chicago</small></a>
+  <input type="checkbox" id="nav-open" class="nav-open" aria-label="Open menu">
   <div class="links">
-    <a href="portfolio.html" aria-current="page">Portfolio</a><a href="faq.html">FAQ &amp; Prices</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    <div class="navgroup">
+      <a href="portfolio.html">Our Work <span class="car">▼</span></a>
+      <div class="drop"><a href="portfolio.html">Portfolio</a><a href="index.html#services">Services</a><a href="contact.html#areas">Areas</a></div>
+    </div>
+    <div class="navgroup">
+      <a href="about.html">About <span class="car">▼</span></a>
+      <div class="drop"><a href="contact.html">Contact</a><a href="blog.html">Blog</a><a href="faq.html">FAQ</a></div>
+    </div>
+    <a href="faq.html">Prices</a>
   </div>
   <a class="btn" href="book-online.html">Book online</a>
+  <label for="nav-open" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
 </nav>
+<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
 
 <header class="hero">
   <span class="eyebrow">Portfolio — H1 first, every photo described</span>
-  <h1>Before &amp; afters</h1>
-  <p class="lede">Real projects, captioned by neighborhood, service and season. Every image carries a description search engines can read; no client addresses, ever.</p>
+  <h1>Explore before &amp; afters</h1>
+  <p class="lede">See how we work with our clients to transform ordinary yards into gardens that combine beauty, function, and sustainability. Drag the handle on any photo to compare. Captioned by neighborhood and service; no client addresses, ever.</p>
 </header>
+
+<section>
+  <div class="ba">
+    <div class="stack">
+      <figure class="baslide">
+        <img src="assets/img/ba-ns-after.webp" alt="After: layered foundation bed of hostas, heuchera and groundcover against the brick facade, North Side Chicago">
+        <img class="over" src="assets/img/ba-ns-before.webp" alt="Before: sparse mulch bed with a few hostas against a brick and glass facade, North Side Chicago">
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+      <p class="note"><strong>North Side, Chicago · Garden updates.</strong> New-home owners partnered with us to update and personalize their yard.</p>
+    </div>
+    <div class="stack">
+      <figure class="baslide">
+        <img src="assets/img/ba-nw-after.webp" alt="After: refreshed naturalistic foundation planting with oakleaf hydrangea and clean mulch, Northwest Side Chicago">
+        <img class="over" src="assets/img/ba-nw-before.webp" alt="Before: overgrown dark foundation bed crowding the walkway, Northwest Side Chicago">
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+      <p class="note"><strong>Northwest Side, Chicago · Garden updates.</strong> For this new build, we designed a yard that&rsquo;s low-maintenance and on-trend — velvety whites, rich browns and mid-tone greens, with drip irrigation solving the dry shade.</p>
+    </div>
+    <div class="stack">
+      <figure class="baslide">
+        <img src="assets/img/ba-ws-after.webp" alt="After: the same yard transformed into a lush garden of white roses, Russian sage and layered perennials, West Side Chicago">
+        <img class="over" src="assets/img/ba-ws-before.webp" alt="Before: bare concrete yard with a garage and no plantings, West Side Chicago">
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+      <p class="note"><strong>West Side, Chicago · Full garden plan &amp; installation.</strong> A few years in the making, this backyard combines ornamental and edible plantings — from bare concrete to a garden that feeds people and pollinators.</p>
+    </div>
+    <div class="stack">
+      <figure class="baslide">
+        <img src="assets/img/ba-shore-after.webp" alt="After: coneflowers, grasses and layered perennials filling the bed along the new cedar fence, North Shore">
+        <img class="over" src="assets/img/ba-shore-before.webp" alt="Before: bare lawn edge along a newly installed cedar fence, North Shore suburban Chicago">
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </figure>
+      <p class="note"><strong>North Shore, suburban Chicago · Garden updates.</strong> This project focused on refreshing a key garden bed along a newly installed fence — structure, seasonal interest and an inviting edge to the property.</p>
+    </div>
+  </div>
+</section>
 
 <section>
   <h2>Townhouse patio &amp; garden, Lincoln Park</h2>
@@ -83,6 +130,30 @@
       <figcaption><strong>Christmas &amp; holiday décor.</strong> Fresh evergreens and copper bells — see <a href="seasonal-containers.html">Seasonal &amp; Christmas Containers</a>.</figcaption>
     </figure>
     <figure class="project card">
+      <img class="photo" src="assets/img/cottage-roses.webp" alt="Pastel roses and cottage-garden perennials spilling over a border beside an 1881 frame home, Chicago">
+      <figcaption><strong>A true cottage garden.</strong> Bordering an 1881 frame home — carefree arching ornamentals and kitchen-garden plants, with ample food for people and pollinators.</figcaption>
+    </figure>
+    <figure class="project card">
+      <img class="photo" src="assets/img/veggie-trellis.webp" alt="Raised kitchen garden with tomato trellises, squash and herbs in a Chicago backyard">
+      <figcaption><strong>Edibles, integrated.</strong> A working kitchen garden inside the ornamental plan — pruning, harvesting and propagating are the hallmark of a mature garden.</figcaption>
+    </figure>
+    <figure class="project card">
+      <img class="photo" src="assets/img/modern-entry.webp" alt="Modern black-railed entry stairs softened with a seasonal planter and fresh foundation planting, Chicago">
+      <figcaption><strong>New build, instant maturity.</strong> Designed around what was worth keeping, with layers that develop an effortless feel over time.</figcaption>
+    </figure>
+    <figure class="project card">
+      <img class="photo" src="assets/img/entry-planter.webp" alt="Evergreen seasonal planter dressing a black front door entry, Chicago">
+      <figcaption><strong>Entryways that welcome.</strong> Low-maintenance seasonal planters keep the front door fresh year-round — see <a href="seasonal-containers.html">Seasonal containers</a>.</figcaption>
+    </figure>
+    <figure class="project card">
+      <img class="photo" src="assets/img/sage-path.webp" alt="Backyard path winding through Russian sage and layered perennials in a Chicago garden">
+      <figcaption><strong>A garden you walk through.</strong> Soft, descending layers and a naturalistic structure — the modern shade-and-sun mix with an immediate sense of maturity.</figcaption>
+    </figure>
+    <figure class="project card">
+      <img class="photo" src="assets/img/annuals-ledge.webp" alt="Vibrant pink and purple flowering annuals maximizing a sunny concrete ledge bed, Chicago">
+      <figcaption><strong>Color where the sun lands.</strong> Flowering annuals maximize a vibrant palette of pinks and purples in the garden&rsquo;s few sunny spots.</figcaption>
+    </figure>
+    <figure class="project card">
       <div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Bucktown front garden, install photos to come">Design presented · install photos to come</div>
       <figcaption><strong>Front garden, Bucktown.</strong> Design &amp; installation in progress — two planting options presented (plum ninebark with feather reed, or hydrangea with ostrich fern), four-season interest, a mulch path for the kids. Before-and-afters land here when the garden does.</figcaption>
     </figure>
@@ -98,5 +169,10 @@
   <span>© 2026 Toots and Roots Gardening Services · Demo rebuild — not the live site · Client photos shared by the business; no addresses published</span>
 </footer>
 </div>
+<script>
+document.querySelectorAll('.baslide input[type="range"]').forEach(function (r) {
+  r.addEventListener('input', function () { r.closest('.baslide').style.setProperty('--pos', r.value + '%'); });
+});
+</script>
 </body>
 </html>

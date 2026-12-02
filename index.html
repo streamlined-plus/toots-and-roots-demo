@@ -27,18 +27,27 @@
 </script>
 </head>
 <body class="home">
-<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
-
 <div class="band">
   <nav class="home-head">
-    <a class="btn caps" href="#services">Explore services</a>
+    <a class="btn caps explore" href="#services">Explore services</a>
     <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Toots and Roots logo: wavy green lettering with a tulip"></a>
+    <input type="checkbox" id="nav-open" class="nav-open" aria-label="Open menu">
     <div class="links">
-      <a href="portfolio.html">Portfolio</a><a href="faq.html">FAQ &amp; Prices</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
-      <a class="btn" href="book-online.html">Book online</a>
+      <div class="navgroup">
+        <a href="portfolio.html">Our Work <span class="car">&#9660;</span></a>
+        <div class="drop"><a href="portfolio.html">Portfolio</a><a href="#services">Services</a><a href="contact.html#areas">Areas</a></div>
+      </div>
+      <div class="navgroup">
+        <a href="about.html">About <span class="car">&#9660;</span></a>
+        <div class="drop"><a href="contact.html">Contact</a><a href="blog.html">Blog</a><a href="faq.html">FAQ</a></div>
+      </div>
+      <a href="faq.html">Prices</a>
     </div>
+    <a class="btn" href="book-online.html">Book online</a>
+    <label for="nav-open" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
   </nav>
 </div>
+<p class="demo-ribbon">Design demo only — the live site is <a href="https://www.tootsandroots.com">tootsandroots.com</a>. Hidden from search engines.</p>
 
 <div class="band band-spring">
   <header class="wrap hero-duo">
@@ -66,7 +75,7 @@
 <div class="band">
   <section class="wrap">
     <span class="eyebrow">Our work</span>
-    <h2>See how we&rsquo;ve helped people — and pollinators — enjoy yards, patios and parkways.</h2>
+    <h2>See how we&rsquo;ve helped people, pets — and pollinators — enjoy yards, patios and parkways.</h2>
     <div class="strip">
       <img src="assets/img/ivy-fence.webp" alt="Ivy climbing a dark wood fence along a stone path in a Chicago garden">
       <img src="assets/img/potentilla.webp" alt="Soft yellow potentilla blooms filling a sunny Chicago border">
