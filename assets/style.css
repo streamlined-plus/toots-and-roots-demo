@@ -270,10 +270,6 @@ body.shrunk .headwrap, body.home.shrunk .band:has(> .home-head) { box-shadow: 0 
   .home-head .logo img { width: 300px; }
 }
 
-/* perks strip takes the tan announcement-bar slot */
-.perks { background: var(--tan); border-bottom: 0; }
-.perks span { color: #070707; }
-.perks svg { color: #184C2E; }
 
 /* demo note becomes a small corner chip — always present, never competing */
 .demo-ribbon { position: fixed; top: auto; bottom: 14px; left: 14px; z-index: 90;
@@ -281,3 +277,8 @@ body.shrunk .headwrap, body.home.shrunk .band:has(> .home-head) { box-shadow: 0 
   padding: 8px 14px; font-size: 11px; line-height: 1.45; text-align: left;
   box-shadow: 0 4px 16px rgba(7, 7, 7, .2); }
 body.home .demo-ribbon { margin: 0; }
+
+/* forgiving nav dropdowns: taller trigger, zero dead zone, invisible bridge */
+.navgroup > a { padding-block: 14px; }
+.drop { top: 100%; }
+.drop::before { content: ""; position: absolute; left: -12px; right: -12px; top: -16px; height: 16px; }
