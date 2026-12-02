@@ -282,3 +282,16 @@ body.home .demo-ribbon { margin: 0; }
 .navgroup > a { padding-block: 14px; }
 .drop { top: 100%; }
 .drop::before { content: ""; position: absolute; left: -12px; right: -12px; top: -16px; height: 16px; }
+
+/* trust bar: true white, framed by hairlines — when the header goes sticky, one line remains */
+.perks { background: var(--card); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+
+/* demo notice: her peach, top of page, dismissible */
+.demo-note { position: relative; background: var(--peach); color: #070707;
+  font: 500 12.5px/1.5 var(--body); text-align: center; padding: 8px 44px;
+  margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
+body.home .demo-note { margin: 0; }
+.demo-note a { color: inherit; text-decoration-color: currentColor; }
+.demo-note button { position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  background: none; border: 0; cursor: pointer; color: #070707;
+  font: 600 16px/1 var(--body); padding: 6px 12px; }
