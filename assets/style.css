@@ -180,7 +180,7 @@ nav { position: relative; }
 .nav-open { display: none; }
 .burger { display: none; }
 @media (max-width: 920px) {
-  nav .links { display: none; }
+  nav .links, .home-head .links { display: none; }
   nav > .btn { margin-left: auto; }
   .home-head > .btn.caps.explore { display: none; }
   .burger { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; cursor: pointer;
