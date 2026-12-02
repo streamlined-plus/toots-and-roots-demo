@@ -131,6 +131,17 @@ footer .cols { display: flex; gap: 24px; flex-wrap: wrap; }
   padding: 8px 14px; color: var(--soft); text-decoration: none; }
 .badge strong { color: var(--ink); }
 
+/* trust stamps — hand-built badge circles in her style (no AI-image fuzz) */
+.stamps { display: flex; gap: 16px; flex-wrap: wrap; }
+.stamp { width: 122px; height: 122px; border-radius: 50%; border: 2px solid var(--moss); background: var(--card);
+  display: grid; place-items: center; align-content: center; gap: 6px; text-align: center; padding: 14px; position: relative; }
+.stamp::before { content: ""; position: absolute; inset: 5px; border: 1.5px dashed var(--moss); border-radius: 50%; opacity: .45; }
+.stamp b { font: 600 9.5px/1.4 var(--body); letter-spacing: .09em; text-transform: uppercase; color: var(--moss); display: block; max-width: 86px; }
+.stamp svg { width: 20px; height: 20px; color: var(--leaf); }
+.stamp.spring { background: var(--spring); }
+.stamp.spring b { color: #184C2E; }
+.stamp.spring svg { color: #184C2E; }
+
 /* note-for-Maddy callout: light but prominent */
 .m-note { border-left: 3px solid var(--bloom); background: var(--card); border: 1px solid var(--ring);
   border-left-width: 3px; border-left-color: var(--bloom); border-radius: 0 var(--radius) var(--radius) 0;
