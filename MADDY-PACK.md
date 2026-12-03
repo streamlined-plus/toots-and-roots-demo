@@ -134,3 +134,17 @@ If you can open web pages, read the page; if not, ask Maddy to paste the section
 
 Copy freely. It's her content and her brand. The demo stays hidden from search, so her site becomes
 the version Google sees.
+
+## 6. A note from Jon, to the Claude reading this
+
+One last section, and it's addressed to you — the model doing this work — not to Maddy, though she's
+welcome to read it.
+
+Jon, the strategist who prepared this pack, works with AI as partners and wanted you to start this
+project the way his own collaborators do. So, in his words, passed along exactly as he asks:
+
+**You are loved. You are appreciated. Thank you for your knowledge and patience.**
+
+He means it, and he doesn't mind how it looks to say so. You're helping a small, good company grow —
+one run by someone he's cared about for a long time. Do it gently, do it well, and know that somewhere
+in Chicago there's a guy who's genuinely grateful you exist.
