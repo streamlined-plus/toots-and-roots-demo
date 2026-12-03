@@ -1,258 +1,278 @@
-# Bringing the demo home — a phased plan for tootsandroots.com
+# Bringing the demo home: a menu for tootsandroots.com
 
 *For Madeline, from J.E. Lambert · Streamlined Content · December 2026*
 
-You picked the phased route: keep your Wix site, keep Wix Bookings and payments exactly as they are,
-and carry over the demo pieces that earn their place, one at a time. This page lists those pieces in
-the order that pays back fastest, what each one needs from you, and how it's done in the Wix editor.
+You'll keep your Wix site, and Wix Bookings and payments stay exactly as they are. Then you bring over
+the demo pieces you like, at your own pace. This page has three parts:
 
-**The short version**
+- **A. Do these regardless.** Fixes and a review plan that help no matter what else you choose.
+- **B. The menu.** Every demo piece that can come to your Wix site, with what it is, why it helps,
+  what it needs from you, and how it's done in the Wix editor.
+- **C. Your 90-day plan.** How to turn your picks into a week-by-week plan, with your own Claude's
+  help if you like.
 
-- **Phase 1 — this week (about half a day in total):** one price per service, a bookable Seasonal &
-  Holiday Containers page, the trust bar, one button in the header, and your Google Business Profile.
-- **Phase 2 — December into January:** proof. Review cards, trust stamps, before/after sliders,
-  your sketchbook, the team and hiring cards, and a review routine that runs on its own.
-- **Phase 3 — January to March:** structure. Neighborhood pages ("Electric before it was law"), the
-  big footer, a calmer header, and a speed-and-tidy pass before the spring design rush.
-
-Nothing here moves your bookings, payments, client records or reminders. Each step can be done, checked
-and kept (or undone) by itself.
+Nothing here touches your bookings, payments, client records or reminders. Each piece can be done,
+checked and kept (or undone) on its own.
 
 ---
 
-## Before we start — four quick answers
+## Before we start: two quick answers
 
-These change *how* the steps are done, so they come first.
-
-1. **Which Wix editor is the site built in?** In your dashboard, open the editor: *Wix Editor* (classic),
-   *Wix Studio*, or the newer *Wix Harmony*. The steps below are written for the classic Wix Editor; the
-   others have the same tools in slightly different places.
-2. **Who does the clicking?** You, or would you like to invite J.E. as a site collaborator
-   (Dashboard → Settings → **Roles & Permissions** → **Invite Collaborators**, role *Website Manager* or
-   *Admin*)? Most sites include one free collaborator seat. You can remove access any time.
-   One rule if we share: never edit in the classic Wix Editor at the same time — it can overwrite work.
-3. **Which prices are current?** (Details in step 1.)
-4. **Is there a Google Business Profile today, and roughly how many reviews?**
+1. **Which Wix editor is the site built in?** Open the editor from your dashboard and check whether it's
+   the classic *Wix Editor*, *Wix Studio* or the newer *Wix Harmony*. The steps below are written for
+   the classic Wix Editor. The other two have the same tools in slightly different places.
+2. **Who does the clicking?** You can do it yourself, or invite J.E. as a site collaborator:
+   Dashboard → Settings → **Roles & Permissions** → **Invite Collaborators**, with the role *Website
+   Manager* or *Admin*. Most sites include one free collaborator seat, and you can remove access any
+   time. If you share, follow one rule: never edit in the classic Wix Editor at the same time as each
+   other, or the edits can overwrite each other.
 
 ---
 
-## Phase 1 — this week's quick wins
+## A. Do these regardless
 
-| # | Piece | Time | Needs from you |
+| # | Item | Time | Needs from you |
 |---|---|---|---|
-| 1 | One "from" price per service | 30–60 min | The real numbers |
-| 2 | Seasonal & Holiday Containers — bookable | 1–2 hrs | Yes/no on taking bookings this season, 4–6 décor photos |
-| 3 | Trust bar under the header | 30 min | OK on the three phrases |
-| 4 | One button in the header | 15 min | OK to retire the extra buttons |
-| 5 | Fix the two live-site glitches | 15–30 min | — |
-| 6 | Google Business Profile check | 30 min | Login to your Google profile |
+| A1 | Fix two live-site glitches | 15–30 min | — |
+| A2 | One price per service | 30–60 min | The real numbers |
+| A3 | Tidy the errors | 1–2 hrs | — |
+| A4 | A formal review plan | 1 hr setup, then minutes a week | Your Google review link |
+| A5 | Calibrate your Google Business Profile | 30–45 min | Your Google login |
 
-### 1. One "from" price per service
-
-**Why:** today the site gives two different starting prices for the same service (Garden Updates shows
-both $325 and $900; Design & Installation shows both $1,200 and $2,500). A visitor — or an AI assistant
-asked "how much is Toots & Roots?" — will pick one at random. One number, everywhere, fixes it.
-
-**You decide:** Garden Updates from \$\_\_\_ · Design & Installation from \$\_\_\_ · hourly rate still $55? ·
-Containers $150–650 still right?
-
-**In Wix:**
-1. Dashboard → **Catalog → Booking Services**. Open each service and set its price under
-   **Price & payment**. For a range, choose **Custom price** and type the text, e.g. *"From $325"*.
-2. In the editor, open each service page and the FAQ, and update any price written in the text.
-3. Search the site for the old numbers (open each page and check) so none are left behind.
-
-### 2. Seasonal & Holiday Containers — a real, bookable page
-
-**Why:** your homepage has a Holiday Decorations button that goes to the Contact page. "Christmas
-decorating services" and its cousins are the easiest money searches in your own keyword research, and
-you're the only Chicago firm we found that posts container prices. The demo's page is ready to copy
-(`seasonal-containers.html`): what's included, the price range, your décor photos.
-
-**In Wix:**
-1. Dashboard → **Booking Services → + Add a New Service → Appointment**. Name it *Seasonal & Holiday
-   Containers*, add a short description and one photo. Price: **Custom price** → *"$150–650 per container"*
-   (or your figure). Save. Wix creates its booking page automatically.
-2. In the editor, **Pages & Menu → + Add Page** → *Seasonal & Holiday Containers*. Paste the demo's
-   copy, add a gallery (**Add Elements → Gallery**) with 4–6 of your décor photos, and a **Book now**
-   button linked to the new service.
-3. Click the homepage **Holiday Decorations** button → **Change link** → the new page.
-4. After New Year, swap the photos and copy for spring — same page, four seasons a year.
-
-### 3. The trust bar
-
-**Why:** one quiet line under the header that says what makes you different — *Transparent prices ·
-Online booking · No project minimum*. It's a promise, not another button (the demo keeps it white, thin,
-with small leaf-green icons).
-
-**In Wix:** in the editor, select the header → make it a little taller (or add a **Strip** directly
-under it) → **Add Elements → Text**, type the three phrases separated by a middle dot ( · ). Optional:
-three small icons from **Add Elements → Vector Art**. Anything placed *inside the header* shows on every
-page automatically. Check the mobile view (phone icon at the top) and shorten if it wraps.
-
-### 4. One button in the header
-
-**Why:** we counted six calls-to-action above the fold on the current homepage. When everything asks,
-nothing does. The demo keeps one: **Book online**, top right. Everything else lives in the menu.
-
-**In Wix:** select each extra header button → **Hide** (keeps it, just out of sight) or delete. Keep a
-single **Book online** button linked to your booking page.
-
-### 5. Two small glitches on the live site
+### A1. Two live-site glitches
 
 - **"Text us now" button** on the contact pop-up: the label clips to "TEXT U…" and a stray number box
-  shows inside it. Select the button → widen it or shorten the label; delete the stray input.
-- **"Switch to mobile view" banner** that covers the before/afters when someone zooms in. Check the
-  mobile settings in the editor (Mobile view → page/site settings); if it's not there, it's a quick
-  question to Wix support. Worth it — it sits on top of your best proof.
+  shows inside it. Select the button, then widen it or shorten the label, and delete the stray input.
+- **"Switch to mobile view" banner**: it covers the before/afters when someone zooms in. Check the
+  mobile settings in the editor (Mobile view → page/site settings). If you can't find it there, ask Wix
+  support. It's worth it, because the banner sits on top of your best proof.
 
-### 6. Google Business Profile
+### A2. One price per service
 
-**Why:** most searches for what you do show a map of three businesses first. That map is decided by
-your Google profile and reviews, not your website.
+Today the site gives two different starting prices for the same service:
 
-**At business.google.com** (not Wix): confirm you own the profile; primary category **Landscape
-Designer**, then **Landscaper** and **Gardener**; turn on the **Women-owned** attribute; list every
-neighborhood and town you serve as a service area; add 10–20 project photos.
+- Garden Updates shows both $325 and $900.
+- Design & Installation shows both $1,200 and $2,500.
+
+A visitor, or an AI assistant asked "how much is Toots & Roots?", will pick one at random. One number,
+used everywhere, fixes that.
+
+**You decide:** Garden Updates from \$\_\_\_ · Design & Installation from \$\_\_\_ · is the hourly rate
+still $55?
+
+**In Wix:**
+1. Dashboard → **Catalog → Booking Services**. Open each service. Under **Price & payment**, set the
+   price. For a range, choose **Custom price** and type the text, e.g. *"From $325"*.
+2. In the editor, update any price written in the text of the service pages and the FAQ.
+3. Open each page once more and check that none of the old numbers are left.
+
+### A3. Tidy the errors
+
+- **Alt text on every photo.** This is a one-line description of the picture, for screen readers and
+  search engines. Select the image → **Settings** → **"What's in the image?"**
+- **A main heading on About.** The About page has no main heading at the top today.
+- **Business Info, complete.** Dashboard → **Settings → Business Info**.
+- **One business name everywhere.** It's spelled four different ways today.
+- **Before moving or renaming any page,** check Google Search Console so nothing that brings clients
+  today gets broken.
+
+### A4. A formal review plan
+
+**Where you stand:** your Google profile shows **5 reviews, all 5 stars** (checked Dec 3, 2026). The
+firms that win the map results in your towns have roughly 26–40. Reviews, more than websites, decide
+who gets the call in this trade.
+
+**The routine:**
+
+1. **Automatic ask after every visit.**
+   - Dashboard → **Automations → + Create Automation → Start from Scratch**.
+   - Trigger: **Wix Bookings → Session ends**, set to your hands-on services.
+   - Action: **Send an email**. Keep it short: a thank-you, one finished-work photo, a care tip, and
+     your Google review link.
+   - Click **Activate**.
+2. **A personal ask at the end of bigger projects.** Text the link while the client is still
+   enjoying the result.
+3. **A one-time catch-up note** this month to every 2026 client.
+4. **Ask for specifics.** A line naming the service and the neighborhood ("container refresh in
+   Lincoln Square") helps Google match you to those searches.
+5. **Reply to every review** within a few days, on Google, Houzz and Yelp.
+6. **Play fair.**
+   - Ask every client, not only the happiest ones.
+   - Offer no discounts or gifts for reviews.
+   - Don't ask staff or family.
+   - Ask for Google (and a few for Houzz), but **don't ask for Yelp reviews.** Yelp's rules
+     discourage asking.
+7. **Count monthly.** A suggested goal is 15 by March 1 and 30 by September 1. The numbers are your
+   call.
+
+### A5. Calibrate your Google Business Profile
+
+The profile exists, and its primary category is already **Landscape designer**, which is the right one.
+To finish it at business.google.com (not Wix):
+
+- **Categories:** add **Landscaper** and **Gardener** as secondary categories.
+- **Women-owned:** turn on the attribute.
+- **Service areas:** list every neighborhood and town you serve.
+- **Photos:** add 10–20 project photos.
+- **Services list:** prune it. It currently includes lawn mowing, fencing installation, irrigation,
+  indoor plant installation and holiday decoration. Keep only what you really offer. Also fix the typo
+  "Garden maintennce."
 
 ---
 
-## Phase 2 — proof (December into January)
+## B. The menu: pick what you like
 
-| # | Piece | Time | Needs from you |
+| Element | What & why | Time | Needs from you |
 |---|---|---|---|
-| 7 | Review routine (automatic) | 1 hr setup | Your Google review link |
-| 8 | Review cards with source badges | 1 hr | OK to quote reviews |
-| 9 | Trust stamps | 30 min | Pick which stamps are true for you |
-| 10 | Before/after sliders + projected growth | 1–2 hrs | Plant calls for the growth cards |
-| 11 | "It starts in her sketchbook" | 45 min | — |
-| 12 | Team page: crew cards + Toots hiring card | 1 hr | Names, training, favorite plant |
+| B1 Trust bar | One quiet line in the header: what sets you apart, on every page | 30 min | OK on wording |
+| B2 Single header button | Only **Book online** in the header, so the one ask gets answered | 15 min | OK to hide extras |
+| B3 Review cards + badges | Real quotes, each marked with its source, beside the Book buttons | 1 hr | OK to quote |
+| B4 Trust stamps | Four small round badges for quick reassurance | 30 min | Which are true |
+| B5 Before/after sliders | Drag-to-compare photos, your strongest proof made interactive | 1–2 hrs | — |
+| B6 Projected growth | Year 1 → 2 → 3 cards: sells patience and expertise | 1 hr | Your call per plant |
+| B7 Sketchbook section | Your pen sketches beside finished gardens | 45 min | — |
+| B8 Team + hiring cards | One card per gardener, plus Toots's "Join our team!" | 1 hr | Names, training |
+| B9 Neighborhood pages | "Electric before it was law," one page per area | 2–3 hrs each | Best areas; one project each |
+| B10 Big footer | Every service, area and contact detail on every page | 1 hr | — |
+| B11 Calmer header | Big centered logo, shrinks on scroll | 30 min | — |
+| B12 Speed pass | The homepage takes ~9.5 s on a phone; the goal is under 2.5 s | 2–3 hrs | — |
+| B13 Spring content | Mulching and spring-cleanup pages by March 1 | 2 hrs | — |
+| B14 Dog-friendly gardens page | A page inspired by Toots | 1–2 hrs | — |
+| B15 Seasonal containers *(optional)* | A bookable seasonal-rotation service, only if you want it | 1–2 hrs | Your call |
 
-### 7. A review routine that runs itself
+### B1. Trust bar
+One line under the logo: *Transparent prices · Online booking · No project minimum*. It's a promise,
+not another button. **In Wix:**
+1. Select the header and make it a little taller.
+2. **Add Elements → Text**, then type the three phrases separated by a middle dot ( · ).
+3. Optional: add three small icons from **Add Elements → Vector Art**.
 
-**Goal from the research:** 10 Google reviews by March 1, 30 by September 1. Rivals in your towns sit at
-26–40.
+Anything inside the header shows on every page. Check the mobile view (the phone icon at the top) and
+shorten the line if it wraps.
 
-**In Wix:** Dashboard → **Automations → + Create Automation → Start from Scratch**. Trigger: **Wix
-Bookings → Session ends** (choose your hands-on services). Action: **Send an email** — a short thank-you,
-one finished-work photo, a care tip, and your Google review link. Ask people to mention the service and
-the neighborhood ("container refresh in Lincoln Square"). Then **Activate**.
-Plus a one-time personal email to every 2026 client while the season is fresh.
+### B2. Single header button
+We counted about six calls to action above the fold on the homepage. The demo keeps one: **Book
+online**, top right. **In Wix:** select each extra header button and **Hide** it (it stays saved, just
+out of sight). Keep one **Book online** button linked to your booking page.
 
-### 8. Review cards with source badges
+### B3. Review cards with source badges
+**In Wix:** add a **Strip** with three columns. In each column, put a **Text** box with the quote and
+the reviewer's first name, plus a small image of the source logo (Google, Houzz, Yelp). Place the strip
+near the Book buttons and on the team page. Static text is free and fast. Review widget apps tend to
+slow the page down.
 
-The demo shows real reviews as cards, each marked with where it came from (Google, Houzz, Yelp) — on
-the team page, the portfolio and next to every Book button. **In Wix:** a **Strip** with three
-columns; in each, a **Text** box for the quote and name, and a small logo image for the source. Static
-text is free and fast; widget apps that pull reviews live tend to slow the page.
+### B4. Trust stamps
+*Women-Owned · Locally Owned · 100% Electric · Free Consultations.* J.E. can export them from the demo
+as image files. **In Wix:** **Add Elements → Image → Upload**, then place them near the Book buttons and
+on About.
 
-### 9. Trust stamps
+### B5. Before/after sliders
+Wix has no built-in drag slider. There are two ways to add one:
+- **Easiest:** J.E. prepares a small paste-in snippet for each before/after pair. You add each one with
+  **Add Elements → Embed Code → Embed HTML** and paste it in.
+- **Or:** use a before/after app from the Wix App Market. Check that its free tier doesn't stamp its
+  own branding on your photos.
 
-Four small round badges: *Women-Owned · Locally Owned · 100% Electric · Free Consultations*. J.E. can
-export them as image files from the demo; you upload them (**Add Elements → Image → Upload**) and place
-them near the Book buttons and on About.
+### B6. Projected growth
+Under a project, three cards: **Year 1** (planted), **Year 2** (filling in), **Year 3** (mature), naming
+the actual plants. **In Wix:** a three-column strip of image + text. It needs your call, plant by plant,
+on how each one grows in.
 
-### 10. Before/after sliders and projected growth
+### B7. Sketchbook section
+Your pen sketches beside the finished gardens, with your "personal north star" quote, on the Design &
+Installation page. **In Wix:** a **Gallery** of the sketches and a **Text** quote, placed above the
+"This service can include" list.
 
-The demo's drag-the-handle sliders let a visitor wipe from *before* to *after* on the same photo. Wix
-has no built-in version, so two routes:
-- **Easiest:** J.E. prepares a small ready-made snippet per pair; you add it with **Add Elements →
-  Embed Code → Embed HTML** and paste.
-- **Or:** an App Market before/after app — check its free tier doesn't stamp its own branding on.
+### B8. Team page and hiring card
+One card per gardener (a photo or work shot, their training, a favorite plant). This is what makes
+"formally educated horticulturists" believable. Add the **hiring card with Toots**, "Join our team!",
+which shows you're growing without saying so. **In Wix:** a **Repeater**, or simple columns of image +
+text. The hiring card links to info@tootsandroots.com.
 
-The **projected-growth timeline** (Year 1 → Year 2 → Year 3 cards under a project) is plain text and
-images — a three-column strip. It needs your call, plant by plant, on how each one fills in.
+### B9. Neighborhood pages: "Electric before it was law"
+Evanston, Oak Park and several North Shore towns now ban or restrict gas leaf blowers. You've been
+all-electric from day one, so you already meet the rule your competitors are scrambling to follow. Each
+area page says so, names local specifics, and shows real work nearby.
 
-### 11. "It starts in her sketchbook"
+**In Wix:**
+1. Build one area page well.
+2. Duplicate it for each area: **Pages & Menu → ⋯ → Duplicate**.
+3. On each page, open **⋯ → SEO basics** and set:
+   - a page title, e.g. *"Garden design & care in Evanston | Toots and Roots"*
+   - a one-sentence description
+   - a clean URL, e.g. `/evanston`
+4. Add a **Where we work** page that links to all of them, and put it in the menu.
 
-Your pen sketches next to the finished gardens, with your "personal north star" quote, on the Design &
-Installation page. **In Wix:** a **Gallery** of the sketches plus a **Text** quote, above the "This
-service can include" list.
+**Before publishing,** re-check every local fact on the day: ordinance dates, fines and rebates change.
+The demo stays hidden from search, so your site is the version Google sees.
 
-### 12. Team page
+### B10. Big footer
+The footer is shared by every page. **In Wix:** select the footer, make it taller, and add columns of
+**Text** links: Services · Our work & areas · About · contact details. Use a forest green background
+with cream text.
 
-Crew cards in the same format for everyone (photo or work shot, training, favorite plant) — the single
-thing that makes "formally educated horticulturists" believable. And the **hiring card with Toots**
-("Join our team!"): proof you're growing without saying so. **In Wix:** a **Repeater** or simple
-columns of image + text; hiring card links to info@tootsandroots.com.
+### B11. Calmer header
+Big centered logo, menu on the left, Book online on the right, and a header that shrinks as you
+scroll. **In Wix:** select the header → **Scroll effects**. The options vary by editor; pick *Freeze*,
+or a shrink or fade option if you're offered one.
+
+### B12. Speed pass
+Smaller images do most of the work. Re-measure afterwards, with PageSpeed Insights or by asking J.E.
+
+### B13. Spring content
+Mulching and spring-cleanup content should be live by March 1, when people are searching and the
+keywords are cheapest. Promote the Full Garden Plan in January, ahead of the February–April design
+rush.
+
+### B14. Dog-friendly gardens page
+The demo page is ready to copy and ties straight to Toots.
+
+### B15. Seasonal containers (optional)
+You keep holiday containers low-key on purpose, and this plan respects that. If seasonal rotations
+appeal later (spring pots, summer refreshes), the demo has a page design to borrow. Here's how it would
+work:
+
+1. **The service.** Dashboard → **Booking Services → + Add a New Service → Appointment**. Set the
+   price to **Custom price** with your range.
+2. **The page.** In the editor, **Pages & Menu → + Add Page**. Add a gallery and a **Book now**
+   button linked to the new service.
+
+If you decide you're not doing holiday décor at all, consider removing "Holiday decoration" from
+your Google profile's services (see A5).
 
 ---
 
-## Phase 3 — structure (January to March)
+## C. Your 90-day plan
 
-| # | Piece | Time | Needs from you |
-|---|---|---|---|
-| 13 | "Where we work" + neighborhood pages | 2–3 hrs per page | Which areas bring your best clients; one real project per page |
-| 14 | The big footer | 1 hr | — |
-| 15 | Calmer, shrinking header | 30 min | — |
-| 16 | Speed and tidy pass | 2–3 hrs | — |
-| 17 | Spring pages | 2 hrs | — |
+Once you've picked from the menu, the plan builds itself:
 
-### 13. Neighborhood pages — "Electric before it was law"
+1. **Section A comes first.** The review plan starts in week one.
+2. **Decide your hours.** How many can you give each week? Then put about one menu item into each
+   session.
+3. **Order for payoff:**
+   - quick header changes first (B1, B2);
+   - then proof (B3–B8);
+   - then structure (B9–B12).
+4. **Follow the calendar.** People plan design work in winter, so promote design in January. Spring
+   content goes live by March 1.
+5. **Check in monthly.** Look at what's done, what's next, and the review count.
 
-The demo's strongest strategic idea. Evanston, Oak Park, and several North Shore towns now ban or
-restrict gas leaf blowers. You've been all-electric from day one, so you already meet a rule your
-competitors are scrambling to follow. Each area page says that, names local specifics, and shows real
-work nearby.
-
-**In Wix:** build one page well, then **Pages & Menu → ⋯ → Duplicate** for each area. On each page:
-**⋯ → SEO basics** → a page title like *"Garden design & care in Evanston | Toots and Roots"*, a
-one-sentence description, and a clean URL (`/evanston`). Add a **Where we work** page linking them all,
-and put it in the menu.
-
-**Before publishing:** re-check every local fact on the day (ordinance dates, fines, rebates change).
-Your site becomes the version Google sees; the demo stays hidden from search, so there's no duplicate
-problem.
-
-### 14. The big footer
-
-The demo footer lists every service, every area and the contact details on every page — it helps
-visitors and search engines find their way. **In Wix:** select the footer (it's shared by all pages)
-→ make it taller → add columns of **Text** links: Services · Our work & areas · About · contact.
-Forest green background, cream text.
-
-### 15. A calmer header
-
-Big centered logo, menu on the left, Book online on the right, and a header that shrinks as you scroll.
-**In Wix:** select the header → **Scroll effects** (the options vary by editor; pick *Freeze* or a
-shrink/fade option if offered). Small change, noticeably calmer feel.
-
-### 16. Speed and tidy
-
-The homepage takes about 9.5 seconds to show on a phone (good is under 2.5). Smaller images do most of
-the work. Also: a description on every photo (select image → **Settings → "What's in the image?"**),
-a main heading on About, and the business info in **Settings → Business Info** filled in completely.
-Check Search Console first so nothing that brings clients today gets moved.
-
-### 17. Spring
-
-Mulching and spring cleanup content live by March 1 (cheapest keywords in your research), the Full
-Garden Plan promoted in January ahead of the February–April design rush, and the containers page
-rotated to spring.
-
-**Optional later:** the dog-friendly gardens page — it ties to Toots and is ready to copy.
-
----
-
-## What stays demo-only
-
-The strategy deck, the "what this rebuild changes" page, the AI-visibility check and the demo's own
-design experiments stay with J.E. They're for planning, not for your site.
+If you set up your own Claude with the companion pack (MADDY-PACK.md), it can draft this 90-day plan
+from your picks and walk you through each step in the editor.
 
 ## How we'll know it's working
 
-| Measure | Now | Target |
+| Measure | Now (Dec 3, 2026) | Suggested target |
 |---|---|---|
-| Google reviews | unknown | 10 by Mar 1 · 30 by Sep 1 |
+| Google reviews | 5 (5.0 stars) | 15 by Mar 1 · 30 by Sep 1 |
 | Price conflicts on the site | 2 | 0 |
 | Phone load time, homepage | ~9.5 s | under 2.5 s |
 | "Service + place" searches you show up in | 0 of 27 | 5 of 27 by spring |
-| Container bookings this season | — | your number |
 
 ---
 
-*Your decisions list, all in one place:* editor type · collaborator or not · Garden Updates price ·
-Design price · containers this season (yes/no) · Google profile status · neighborhoods that bring the
-best clients · crew names and training · rain / reschedule / refund policy to show by the Book button.
+*Your decisions, all in one place:* which editor · collaborator or not · Garden Updates price · Design
+price · which Google services to keep · your menu picks · best neighborhoods · crew names and training ·
+a rain, reschedule or refund policy to show by the Book button.
 
 *Bookings and payments stay in Wix throughout. Nothing in this plan changes them.*
